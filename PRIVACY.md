@@ -29,7 +29,7 @@ remac تطبيق للتحكم بجهاز الماك من الآيفون. يتك�
 remac ما هو موجّه للأطفال تحت 13 سنة، وما نجمع بيانات من أي أحد.
 
 ## التواصل
-لأي سؤال عن الخصوصية: omar@liora.sa
+لأي سؤال عن الخصوصية: info@flamson.sa
 
 ---
 
@@ -64,4 +64,4 @@ remac lets you control your Mac from your iPhone. It has two apps: remac for iPh
 remac is not directed at children under 13, and we collect no data from anyone.
 
 ## Contact
-Privacy questions: omar@liora.sa
+Privacy questions: info@flamson.sa
